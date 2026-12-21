@@ -16,6 +16,7 @@ Hago herramientas que ayudan a entender qué está pasando y a decidir qué hace
 
 | Proyecto | Qué hace | Demo |
 |---|---|---|
+| [Asistente de ventas](https://github.com/jp0rt4ls/asistente-ventas-v2) | Agente que contesta preguntas sobre ventas y stock, con dashboard y reportes. La demo funciona sin IA para no tener costo. | [Abrir](https://asistente-ventas-jp0rt4ls.vercel.app) |
 | [BYMA Intelligence](https://github.com/jp0rt4ls/byma-intelligence-v2) | Prototipo propio de una terminal de mercado. Sin afiliación con BYMA. | [Abrir](https://byma-intelligence-v2.vercel.app) |
 | [Central Red](https://github.com/jp0rt4ls/central-red-v2) | Panel para publicar en varias redes sociales desde un solo lugar. | Solo código |
 | [Lab TradingIA](https://github.com/jp0rt4ls/lab-tradingia-v2) | Laboratorio de operaciones simuladas que ajusta sus decisiones según los resultados. | Solo código |
