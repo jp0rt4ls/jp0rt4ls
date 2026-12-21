@@ -17,6 +17,7 @@ Hago herramientas que ayudan a entender qué está pasando y a decidir qué hace
 | Proyecto | Qué hace | Demo |
 |---|---|---|
 | [Asistente de ventas](https://github.com/jp0rt4ls/asistente-ventas-v2) | Agente que contesta preguntas sobre ventas y stock, con dashboard y reportes. La demo funciona sin IA para no tener costo. | [Abrir](https://asistente-ventas-jp0rt4ls.vercel.app) |
+| [Verdulería](https://github.com/jp0rt4ls/verduleria-v2) | Sistema de gestión para una verdulería con depósito y varios locales: compras, envíos, mostrador, caja y tableros por rol. Copia de un sistema hecho para un negocio real. | [Abrir](https://verduleria-jp0rt4ls.vercel.app) |
 | [Ferretería](https://github.com/jp0rt4ls/ferreteria-v2) | Web y panel de una ferretería rural: calculadora de alambrado, catálogo y seguimiento de pedidos. Copia de un sistema hecho para un negocio real. | [Abrir](https://ferreteria-jp0rt4ls.vercel.app) |
 | [BYMA Intelligence](https://github.com/jp0rt4ls/byma-intelligence-v2) | Prototipo propio de una terminal de mercado. Sin afiliación con BYMA. | [Abrir](https://byma-intelligence-v2.vercel.app) |
 | [Central Red](https://github.com/jp0rt4ls/central-red-v2) | Panel para publicar en varias redes sociales desde un solo lugar. | Solo código |
