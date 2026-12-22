@@ -24,6 +24,8 @@ Hago herramientas que ayudan a entender qué está pasando y a decidir qué hace
 | [BYMA Intelligence](https://github.com/jp0rt4ls/byma-intelligence-v2) | Prototipo propio de una terminal de mercado. Sin afiliación con BYMA. | [Abrir](https://byma-intelligence-v2.vercel.app) |
 | [Central Red](https://github.com/jp0rt4ls/central-red-v2) | Panel para publicar en varias redes sociales desde un solo lugar. | Solo código |
 | [Lab TradingIA](https://github.com/jp0rt4ls/lab-tradingia-v2) | Laboratorio de operaciones simuladas que ajusta sus decisiones según los resultados. | Solo código |
+| [Chami](https://github.com/jp0rt4ls/mapas-conceptuales/blob/main/chami/README.md) | Sala de chat y terminal de mercado para una mesa de trading, con un asistente de IA. Código privado. | Mapa conceptual |
+| [Oficina online](https://github.com/jp0rt4ls/mapas-conceptuales/blob/main/oficina-startup/README.md) | Oficina privada para dos socios: ideas con puntaje, proyectos, tareas y chat. Código privado. | Mapa conceptual |
 
 Las demos se abren sin usuario ni contraseña y usan datos inventados. Trabajo con asistencia de IA (Claude Code), y cada proyecto explica qué hace y cuáles son sus límites.
 
