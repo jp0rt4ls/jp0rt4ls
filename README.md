@@ -12,6 +12,12 @@ Hago herramientas que ayudan a entender qué está pasando y a decidir qué hace
 | [Reportes ejecutivos](https://github.com/jp0rt4ls/reportes-ejecutivos) | Convierte una planilla de ventas en un informe de una página, en PDF y Excel, con lo que conviene mirar. | [Abrir](https://reportes-ejecutivos-jp0rt4ls.vercel.app) |
 | [Gestión de obras](https://github.com/jp0rt4ls/gestion-obras-v2) | Presupuestos, cobranzas, caja y personal de una constructora. Copia de un sistema que hice para una empresa real. | [Abrir](https://gestion-obras-v2.vercel.app) |
 
+## Para educación
+
+| Proyecto | Qué hace | Demo |
+|---|---|---|
+| [Energía para un día](https://github.com/jp0rt4ls/energia-escuela) | Simulador para secundaria: los estudiantes abastecen de electricidad a una ciudad inventada con sol, viento, agua y gas, y ven hora por hora si alcanza, cuánto cuesta y cuánto contamina. Con guía docente. | [Abrir](https://energia-escuela-jp0rt4ls.vercel.app) |
+
 ## En desarrollo
 
 | Proyecto | Qué hace | Demo |
