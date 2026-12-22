@@ -17,6 +17,7 @@ Hago herramientas que ayudan a entender qué está pasando y a decidir qué hace
 | Proyecto | Qué hace | Demo |
 |---|---|---|
 | [Asistente de ventas](https://github.com/jp0rt4ls/asistente-ventas-v2) | Agente que contesta preguntas sobre ventas y stock, con dashboard y reportes. La demo funciona sin IA para no tener costo. | [Abrir](https://asistente-ventas-jp0rt4ls.vercel.app) |
+| [Cabañas](https://github.com/jp0rt4ls/cabanas-v2) | Web de reservas con calendario, panel de gestión y check-in online para un complejo de cabañas. Copia de un sistema hecho para un negocio real. | [Abrir](https://cabanas-jp0rt4ls.vercel.app) |
 | [Tienda infantil](https://github.com/jp0rt4ls/tienda-infantil-v2) | Tienda online y panel de una tienda de ropa de bebé: ventas, stock por talle, proveedores, gastos y tableros. Copia de un sistema hecho para un negocio real. | [Abrir](https://tienda-infantil-jp0rt4ls.vercel.app) |
 | [Verdulería](https://github.com/jp0rt4ls/verduleria-v2) | Sistema de gestión para una verdulería con depósito y varios locales: compras, envíos, mostrador, caja y tableros por rol. Copia de un sistema hecho para un negocio real. | [Abrir](https://verduleria-jp0rt4ls.vercel.app) |
 | [Ferretería](https://github.com/jp0rt4ls/ferreteria-v2) | Web y panel de una ferretería rural: calculadora de alambrado, catálogo y seguimiento de pedidos. Copia de un sistema hecho para un negocio real. | [Abrir](https://ferreteria-jp0rt4ls.vercel.app) |
